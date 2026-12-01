@@ -1,0 +1,21 @@
+{
+  "description": "Curated MLOps resources: the best open-source MLOps tools by category (tracking, versioning, pipelines, serving, monitoring, LLMOps), free courses, books, papers, a staged roadmap, projects and a production checklist.",
+  "topics": [
+    "mlops",
+    "awesome-list",
+    "machine-learning",
+    "llmops",
+    "mlflow",
+    "model-deployment",
+    "model-monitoring",
+    "ml-engineering",
+    "data-versioning",
+    "kubernetes",
+    "machine-learning-engineering",
+    "mlops-tools",
+    "awesome",
+    "python",
+    "data-engineering"
+  ],
+  "pages": true
+}

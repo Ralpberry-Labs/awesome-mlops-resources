@@ -1,0 +1,6 @@
+title: "Awesome MLOps Resources: The Best MLOps Tools, Courses and Guides for 2027"
+description: "Curated MLOps resources: the best open-source MLOps tools by category (tracking, versioning, pipelines, serving, monitoring, LLMOps), free courses, books, papers, a staged roadmap, projects and a production checklist."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
