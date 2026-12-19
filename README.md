@@ -275,6 +275,7 @@ TorchServe is now marked "Limited Maintenance" (no planned updates or security p
 | [Ollama](https://github.com/ollama/ollama) | The easiest way to run local models on a laptop, built on llama.cpp. |
 | [NVIDIA TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | Maximum throughput on NVIDIA hardware, at the cost of more build complexity. |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Gateway that puts 100+ model providers behind one OpenAI-style API, with budgets, retries, fallbacks and logging. |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) with a React console, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits and prepaid usage billing. |
 
 Hugging Face's Text Generation Inference (TGI) is in maintenance mode; Hugging Face points users to vLLM and SGLang for new deployments.
 
