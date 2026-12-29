@@ -297,6 +297,7 @@ What to monitor, in order of importance: (1) the business metric the model exist
 | [Langfuse](https://github.com/langfuse/langfuse) | OSS core (MIT) | **Best default for self-hosting.** Traces, prompt management, datasets, evals and cost tracking. Part of ClickHouse since January 2026; remains open source. |
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | Source available (Elastic License 2.0) | OpenTelemetry-based tracing and evaluation that runs locally in a notebook or as a server. Free to self-host. |
 | [MLflow 3 tracing and GenAI evaluation](https://mlflow.org/docs/latest/genai/) | OSS | Good choice if you already use MLflow for classic models. |
+| [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) | MIT (n8n connector) | Compare two mission manifests in n8n using fixed inputs, then inspect measured changes before adding a hosted observation service. |
 | [Opik](https://github.com/comet-ml/opik) | OSS | Comet's open-source tracing, evaluation and prompt optimization tool. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | OSS (MIT) | CLI and CI tool for prompt and model regression tests and red teaming. Now part of OpenAI; still MIT licensed. |
 | [DeepEval](https://github.com/confident-ai/deepeval) | OSS | Pytest-style unit tests for LLM outputs with many built-in metrics. |
